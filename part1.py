@@ -1,4 +1,3 @@
-#สร้าง product_list เริ่มต้น (ว่าง)
 product_list = {}
 
 def add_product(product_list, product_name, product_quantity):
